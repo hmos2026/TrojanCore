@@ -1,0 +1,8 @@
+{
+  "name": "libcore.so",
+  "version": "1.0.0",
+  "description": "DSHConnect Trojan proxy core",
+  "main": "Index.d.ts",
+  "author": "",
+  "license": "Apache-2.0"
+}
